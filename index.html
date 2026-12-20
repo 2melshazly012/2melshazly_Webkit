@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" manifest="cache.manifest">
+<head>
+<meta charset="utf-8">
+<script>(function(){var ready=false;try{ready=localStorage.getItem('theMZKitCacheReady')==='1'}catch(e){}try{var a=window.applicationCache;if(a&&a.status!==a.UNCACHED&&a.status!==a.OBSOLETE)ready=true}catch(e){}if(!ready&&location.pathname.slice(-10)!=='cache.html'){location.replace('cache.html');}})();</script>
+<title>GoldHEN Launcher - 2M ELSHAZLY</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#05030a;color:#fff;font-family:"Segoe UI",Arial,Helvetica,sans-serif;overflow-x:hidden}
+.page{min-height:100%;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;
+ background-color:#080510;background-image:linear-gradient(rgba(5,3,10,.24),rgba(5,3,10,.30)),url('images/2m-elshazly-allpages-bg-v69.jpg');background-position:center center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed,fixed}
+.bar{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:14px 4%;border-bottom:2px solid #8a2be2;box-shadow:0 2px 18px rgba(138,43,226,.6)}
+.brand{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.ps4{font-size:34px;font-weight:300;letter-spacing:3px;font-style:italic;padding-right:18px;margin-right:18px;border-right:2px solid #444}
+.mzsmall{font-size:36px;font-weight:900;font-style:italic;letter-spacing:-1px}
+.mzsmall b{color:#a43cff}
+.hl{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:10px}
+.hl .txt{text-align:right;margin-right:22px}
+.hl .logo{display:block;height:74px;width:auto;margin:0 0 4px auto}
+.hl .t1{font-size:22px;font-weight:700}
+.hl .t1 span{color:#b45cff}
+.hl .t2{font-size:14px;color:#a43cff;margin-top:2px}
+.fw-pill{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:7px;border:1px solid #7432aa;border-radius:12px;padding:8px 11px;background:rgba(18,10,34,.72);box-shadow:0 0 10px rgba(138,43,226,.22);white-space:nowrap}
+.fw-pill span{font-size:11px;letter-spacing:.5px;color:#c8a6e8}
+.fw-pill strong{font-size:15px;color:#fff}
+.ver{border:2px solid #8a2be2;border-radius:16px;padding:12px 18px;font-weight:700;font-size:18px;box-shadow:0 0 12px rgba(138,43,226,.5)}
+.main{-webkit-flex:1;flex:1;display:-webkit-flex;display:flex;padding:3% 4%}
+ .left{width:38%;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center;-webkit-align-items:center;align-items:center;text-align:center;
+ background:radial-gradient(ellipse at 50% 50%,rgba(140,50,255,.35),transparent 65%)}
+.mz-brand-art{display:block;width:100%;max-width:300px;height:auto;filter:drop-shadow(0 0 24px rgba(140,50,255,.48))}
+.mzbig b{color:#a43cff;text-shadow:0 0 36px rgba(164,60,255,1)}
+.line{width:80%;height:3px;margin:14px 0 12px;background:-webkit-linear-gradient(left,transparent,#a43cff,transparent);background:linear-gradient(to right,transparent,#a43cff,transparent)}
+.tag{letter-spacing:10px;font-size:18px;color:#ddd}
+.tag i{color:#a43cff;font-style:normal;margin:0 6px}
+.right{width:62%;padding-left:3%;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center}
+.card{border:2px solid #7b2cd6;border-radius:22px;background:rgba(18,10,34,.85);box-shadow:0 0 14px rgba(138,43,226,.45)}
+.ready{display:none}
+.ok{width:70px;height:70px;border:5px solid #22e24a;border-radius:50%;color:#22e24a;font-size:42px;line-height:60px;text-align:center;margin-right:22px;-webkit-flex-shrink:0;flex-shrink:0}
+.ready .m{-webkit-flex:1;flex:1}
+.ready h2{color:#22e24a;font-size:32px}
+.ready p{font-size:18px;margin-top:4px}
+.ready .logo{height:96px;width:auto;display:block}
+.launch{display:block;width:100%;border:3px solid #d9a8ff;border-radius:24px;padding:18px 24px;margin-bottom:14px;color:#fff;font-size:38px;font-weight:700;cursor:pointer;
+ background:-webkit-linear-gradient(top,#7a2cf0,#4a14b0);background:linear-gradient(to bottom,#7a2cf0,#4a14b0);box-shadow:0 0 26px rgba(160,70,255,.8)}
+.launch:focus,.tile:focus{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 12px rgba(190,110,255,.65)}
+.launch:hover,.tile:hover{filter:brightness(1.08)}
+.launch,.tile{transition:filter .12s ease,background-color .12s ease}
+.launch:active,.tile:active{filter:brightness(.94)}
+.launch .pl{display:inline-block;width:0;height:0;border-left:34px solid #fff;border-top:20px solid transparent;border-bottom:20px solid transparent;margin-right:18px;vertical-align:middle}
+.launch[disabled]{opacity:.45;cursor:not-allowed}
+.hen-choices{display:-webkit-flex;display:flex;gap:10px;margin:-2px 0 18px;flex-wrap:wrap}.hen-option{-webkit-flex:1;flex:1;min-width:120px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;gap:10px;padding:12px 14px;border:1px solid #64269c;border-radius:14px;background:rgba(18,10,34,.88);color:#d8c7e8;font-weight:700;cursor:pointer;box-shadow:0 0 10px rgba(138,43,226,.22)}.hen-option.selected{border-color:#c27aff;background:linear-gradient(135deg,#321452,#1a0c28);color:#fff;box-shadow:0 0 16px rgba(164,60,255,.42)}.hen-option input{width:18px;height:18px;accent-color:#b45cff}
+.row{display:-webkit-flex;display:flex;margin:0 -9px 18px}
+.menu-row{margin:40px 0 12px;gap:18px}
+.menu-row .tile{margin:0;min-height:116px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+.info{-webkit-flex:1;flex:1;margin:0 9px;padding:18px 20px}
+.info small{display:block;font-size:18px;color:#ddd}
+.info strong{display:block;font-size:34px;margin-top:2px}
+.good{color:#22e24a}.bad{color:#ff5a5a}
+.tile{-webkit-flex:1;flex:1;margin:0 9px;padding:18px 8px;text-align:center;font-size:19px;font-weight:600;color:#fff;cursor:pointer;display:block;text-decoration:none}
+.tile .ic{font-size:50px;color:#b45cff;margin-bottom:8px;display:block}
+.foot{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:16px 4%;border-top:2px solid #8a2be2;font-size:20px}
+.foot .logo{height:46px;width:auto;vertical-align:middle;margin-right:12px}
+.foot b{color:#a43cff}
+.foot .c{letter-spacing:6px;color:#ccc;font-size:16px}
+.foot .r{color:#a43cff;font-style:italic}
+.about-trigger{position:absolute;top:92px;left:41%;z-index:3;border:1px solid #8d3bd0;border-radius:12px;padding:9px 16px;background:rgba(18,10,34,.9);color:#ead7ff;font-size:15px;font-weight:700;cursor:pointer;box-shadow:0 0 14px rgba(138,43,226,.32)}
+.about-trigger:focus,.about-trigger:hover{outline:none;background:#291344;box-shadow:0 0 18px rgba(164,60,255,.58)}
+.about-trigger .about-i{display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;border:1.5px solid #c785ff;border-radius:50%;margin-right:8px;color:#d8a8ff;font-family:Georgia,serif;font-weight:700}
+.about-overlay{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,1,7,.78)}.about-overlay.open{display:flex}
+.about-panel{width:min(92vw,440px);max-height:92vh;overflow:auto;border:1px solid #8c3bd1;border-radius:24px;padding:25px;background:linear-gradient(155deg,rgba(29,15,48,.99),rgba(8,6,14,.99));box-shadow:0 0 34px rgba(138,43,226,.42),inset 0 0 26px rgba(138,43,226,.08)}
+.about-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:17px;border-bottom:1px solid #51237a}.about-head h2{font-size:29px;color:#f2e7ff}.about-close{border:0;background:transparent;color:#d7b2f5;font-size:32px;cursor:pointer;padding:0 6px}
+.about-credit{text-align:center;padding:25px 5px 23px;border-bottom:1px solid #392048;color:#d8c5e9;font-size:18px;line-height:1.5}.about-credit strong{color:#b65cff;white-space:nowrap}
+.about-contacts{padding-top:20px}.about-contacts h3{text-transform:uppercase;letter-spacing:3px;font-size:14px;color:#c58cf2;margin-bottom:13px}
+.about-link{min-height:54px;display:flex;align-items:center;gap:13px;margin:10px 0;padding:12px 14px;border:1px solid #583078;border-radius:14px;background:rgba(24,13,37,.9);color:#f1e6fb;text-decoration:none;font-size:16px;overflow-wrap:anywhere}.about-link:hover{border-color:#b45cff;background:#241237}.about-link svg{width:25px;height:25px;flex:none;fill:currentColor;color:#d5b3f3}
+.about-link.whatsapp svg{color:#50d890}.address-block{margin-top:18px;padding:17px;border:1px solid #583078;border-radius:17px;background:rgba(17,10,28,.88)}.address-title{text-align:center;color:#c58cf2;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}.address-line{display:flex;align-items:center;justify-content:center;gap:9px;color:#f1e6fb;font-size:16px;line-height:1.65;text-align:center}.address-line svg{width:23px;height:23px;flex:none;fill:#d5b3f3}
+#toast{position:fixed;left:50%;bottom:90px;-webkit-transform:translateX(-50%) translateY(10px);transform:translateX(-50%) translateY(10px);background:#1b0f33;border:2px solid #a43cff;border-radius:14px;padding:14px 26px;font-size:20px;display:block;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:9}
+#toast.show{-webkit-transform:translateX(-50%) translateY(0);transform:translateX(-50%) translateY(0);opacity:1;visibility:visible}
+@media (max-width:900px){
+  .main{display:block}.left{width:100%;margin-bottom:20px}.right{width:100%;padding:0}
+ .mz-brand-art{max-width:220px}.row{display:block;margin:0}.info,.tile{margin:0 0 12px}.tile{display:block}
+  .menu-row{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:46px 0 24px;gap:18px}.menu-row .tile{-webkit-flex:1 1 calc(50% - 18px);flex:1 1 calc(50% - 18px);min-width:130px;margin:0;display:-webkit-flex;display:flex}
+  .foot .c{display:none}.launch{font-size:30px}.ps4{font-size:22px}.mzsmall{font-size:24px}.fw-pill{padding:6px 8px}.fw-pill span{font-size:9px}.fw-pill strong{font-size:12px}.ver{padding:9px 11px;font-size:14px}
+  .about-trigger{top:74px;left:4%;font-size:13px;padding:7px 11px}.about-panel{padding:19px}.about-head h2{font-size:25px}.about-credit{font-size:16px}
+}
+\n.apps-view{position:fixed;inset:0;z-index:20;display:none;overflow:auto;background-color:#080510;background-image:linear-gradient(rgba(5,3,10,.24),rgba(5,3,10,.30)),url('images/2m-elshazly-allpages-bg-v69.jpg');background-position:center center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed,fixed;color:#fff;padding:32px 4%;box-sizing:border-box}.apps-view.open{display:block}
+.apps-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #6523a9;padding:0 0 20px;margin-bottom:24px}.apps-title{font-size:30px;font-weight:800;color:#e9d7ff}.apps-actions{display:flex;gap:12px}
+.apps-btn{border:1px solid #9d4be8;border-radius:12px;background:#190d2a;color:#fff;padding:12px 18px;font-size:17px;font-weight:700;cursor:pointer;box-shadow:0 0 12px rgba(138,43,226,.25)}.apps-btn:hover{background:#291344}.apps-grid{display:flex;flex-wrap:wrap;gap:18px}
+.app-card{width:152px;min-height:174px;box-sizing:border-box;padding:14px;border:1px solid #8b36cf;border-radius:18px;background:linear-gradient(145deg,rgba(34,18,53,.96),rgba(14,9,24,.96));box-shadow:0 0 16px rgba(138,43,226,.28);color:#fff;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center}.app-icon{width:88px;height:88px;border:1px solid #b45cff;border-radius:24px;background:linear-gradient(145deg,#37165a,#160d24);display:flex;align-items:center;justify-content:center;margin-bottom:12px;overflow:hidden;color:#d6a5ff;font-size:35px;font-weight:800;box-shadow:inset 0 0 18px rgba(164,60,255,.18)}.app-icon img{width:100%;height:100%;object-fit:cover}.app-name{font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.apps-form{display:none;max-width:480px;border:1px solid #7b2cd6;border-radius:18px;background:#100a1b;padding:18px;margin:0 0 22px;box-shadow:0 0 18px rgba(138,43,226,.2)}.apps-form.open{display:block}.apps-form label{display:block;margin:10px 0 6px;color:#d9c7ed}.apps-form input{width:100%;box-sizing:border-box;border:1px solid #60308a;border-radius:10px;background:#090611;color:#fff;padding:12px;font-size:16px}.apps-form .form-actions{display:flex;gap:10px;margin-top:14px}@media(max-width:700px){.apps-view{padding:20px 5%}.apps-title{font-size:23px}.apps-head{align-items:flex-start;gap:12px}.apps-actions{flex-direction:column}.app-card{width:calc(50% - 9px)}}
+ #tools .ic img{width:54px;height:54px;object-fit:contain;border-radius:10px}
+</style>
+
+</head>
+<body>
+
+<div class="page">
+ <div class="bar">
+  <div class="brand"><span class="ps4">PS4</span><span class="mzsmall">2M <b>ELSHAZLY</b></span></div>
+   <div class="hl">
+    <div class="fw-pill"><span>Firmware</span><strong id="fw">...</strong></div>
+   <div class="ver">v1.0</div>
+  </div>
+ </div>
+
+ <button class="about-trigger" id="aboutOpen" type="button" aria-haspopup="dialog" aria-controls="aboutOverlay"><span class="about-i">i</span>About</button>
+
+ <div class="main">
+  <div class="left">
+   
+  </div>
+
+  <div class="right">
+   <div class="card ready">
+    <div class="ok" id="okIcon">&#10003;</div>
+    <div class="m"><h2 id="readyTitle">GoldHEN Ready!</h2><p id="readyMsg">Press the button to launch GoldHEN</p></div>
+    
+   </div>
+
+    <button class="launch" id="launchBtn" type="button"><span class="pl"></span><span id="launchLabel">Launch GoldHEN</span></button>
+     <div class="hen-choices" id="henChoices" role="group" aria-label="Choose HEN flavor">
+      <label class="hen-option"><input type="radio" name="henFlavor" value="GoldHEN"><span>GoldHEN</span></label>
+      <label class="hen-option"><input type="radio" name="henFlavor" value="PS4HEN"><span>PS4HEN</span></label>
+      <label class="hen-option"><input type="radio" name="henFlavor" value="nexHEN"><span>nexHEN</span></label>
+     </div>
+
+    <div hidden aria-hidden="true"><span id="con">PS4</span><span id="st" class="good">Ready</span></div>
+
+    <div class="row menu-row">
+    <button class="card tile" id="reload" type="button"><span class="ic"><svg viewBox="0 0 64 64" width="54" height="54" aria-hidden="true"><path d="M50 24A20 20 0 0 0 14 20" fill="none" stroke="#b45cff" stroke-width="5" stroke-linecap="round"/><path d="M13 10v12h12M14 40a20 20 0 0 0 36 4" fill="none" stroke="#b45cff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M51 54V42H39" fill="none" stroke="#b45cff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Update Cache</button>
+    <button class="card tile" id="apps" type="button"><span class="ic"><svg viewBox="0 0 64 64" width="54" height="54" aria-hidden="true"><rect x="8" y="12" width="34" height="40" rx="8" fill="none" stroke="#b45cff" stroke-width="4"/><rect x="22" y="7" width="34" height="40" rx="8" fill="#160d24" stroke="#d18cff" stroke-width="4"/><path d="M31 20h16M31 28h16M31 36h10" stroke="#d18cff" stroke-width="3" stroke-linecap="round"/></svg></span>Homebrew Apps</button>
+    <button class="card tile" id="myps4" type="button"><span class="ic"><svg viewBox="0 0 64 64" width="54" height="54" aria-hidden="true"><rect x="11" y="9" width="42" height="28" rx="5" fill="none" stroke="#d18cff" stroke-width="4"/><path d="M20 47h24M26 37v10m12-10v10M21 20h8m-4-4v8m13-3h.1m6 4h.1" stroke="#b45cff" stroke-width="4" stroke-linecap="round"/><path d="M50 42c-5-5-12 2-6 8l6 5 6-5c6-6-1-13-6-8z" fill="#a43cff"/></svg></span>My PS4</button>
+    <button class="card tile" id="tools" type="button"><span class="ic"><img src="images/tools-cover.svg" alt="Tools"></span>Tools</button>
+   </div>
+  </div>
+ </div>
+
+ <div class="foot">
+
+  <div class="c">PS4 MODDING COMMUNITY</div>
+  <div class="r">Mod Your PS4. Enjoy Freedom. &hearts;</div>
+ </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="about-overlay" id="aboutOverlay" aria-hidden="true">
+ <section class="about-panel" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+  <div class="about-head"><h2 id="aboutTitle">About</h2><button class="about-close" id="aboutClose" type="button" aria-label="Close About">&times;</button></div>
+  <div class="about-credit">Coded &amp; Development by<br><strong>2M ELSHAZLY</strong></div>
+  <div class="about-contacts">
+   <h3>Contacts</h3>
+   <a class="about-link" href="tel:01103661558" aria-label="Call 01103661558">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.6 3.1 3.5 5 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.4 21 3 13.6 3 4.7c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.2 1.1z"/></svg>
+    <span>01103661558</span>
+   </a>
+   <a class="about-link whatsapp" href="https://wa.me/201103661558" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 01103661558">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2.3 22l5.4-1.4A9.8 9.8 0 1 0 12 2zm0 17.7a7.8 7.8 0 0 1-4-1.1l-.3-.2-3.2.8.9-3.1-.2-.3A7.8 7.8 0 1 1 12 19.7zm4.3-5.8c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.2c-.2.2-.6.7-.7.8-.1.2-.3.2-.5.1s-.9-.3-1.8-1.1c-.7-.6-1.1-1.3-1.3-1.5-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9 0 1.1.8 2.1.9 2.2.1.2 1.6 2.4 3.8 3.3.5.2.9.3 1.2.4.5.2 1 .1 1.4.1.4-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1-.1-.2-.2-.2-.4-.3z"/></svg>
+    <span>01103661558</span>
+   </a>
+   <div class="address-block">
+    <div class="address-title">Address</div>
+    <div class="address-line" dir="rtl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>العجمي - الهانوفيل - مول بانورما<br>البيطاش - بجوار - مسجد الغفران</span></div>
+   </div>
+  </div>
+ </section>
+</div>
+
+<script src="cache.js?v=1"></script>
+<script>
+(function () {
+  // ===== الإعدادات =====
+  // الفيرموير المدعوم لـ GoldHEN
+  function firmwareSupported(fw) {
+    var n = parseFloat(fw);
+    return fw === "5.05" || fw === "5.07" ||
+      (n >= 6.00 && n <= 6.71) || fw === "6.72" || (n >= 6.73 && n <= 6.99) ||
+      (n >= 7.00 && n <= 8.52) || (n >= 9.00 && n <= 9.60) ||
+      (n >= 10.00 && n <= 11.02) || (n > 11.02 && n <= 12.02) ||
+      (n >= 12.50 && n <= 13.00) || (n >= 13.02 && n <= 13.52) ||
+      (n >= 14.00 && n <= 14.02);
+  }
+  // مسار ملف الـ payload لكل فيرموير: payloads/goldhen_900.bin
+  function payloadPath(fw) { return "goldhen.bin"; }
+  // سكريبت الاستغلال (exploit) لكل فيرموير - حطه بنفسك: exploit/900.js
+  // لازم يعرّف الدالة: window.MZ_run(fw, payloadUrl)
+  function exploitPath(fw) { return "exploit/" + fw.replace(".", "") + ".js"; }
+
+  function $(id) { return document.getElementById(id); }
+  var henFlavor = "GoldHEN";
+  try { var savedHen = localStorage.getItem("jailbreakFlavor"); if (savedHen === "GoldHEN" || savedHen === "PS4HEN" || savedHen === "nexHEN") henFlavor = savedHen; } catch (e) {}
+  function toast(msg) {
+    var t = $("toast"); t.textContent = msg; t.className = "show";
+    clearTimeout(toast._t); toast._t = setTimeout(function () { t.className = ""; }, 6500);
+  }
+
+  // ===== قراءة الفيرموير من المتصفح تلقائياً =====
+  var fw = null;
+  var m = /PlayStation[ ]?4[ \/]([0-9]+\.[0-9]+)/i.exec(navigator.userAgent);
+  if (m) fw = m[1];
+  if (fw && fw.split(".")[1] && fw.split(".")[1].length === 1) fw += "0";
+
+  var supported = false;
+  if (fw) {
+    supported = firmwareSupported(fw);
+    $("fw").textContent = fw;
+  } else {
+    $("fw").textContent = "Unknown";
+  }
+
+  function setState(state) {
+    var ok = state === "ready" || state === "loaded";
+    $("st").textContent = state === "loaded" ? "GoldHEN loaded \u2713" : (state === "ready" ? (henFlavor === "GoldHEN" ? "Ready \u2713" : henFlavor + " selected") : (state === "busy" ? "Checking..." : "Not supported"));
+    $("st").className = ok || state === "busy" ? "good" : "bad";
+    $("okIcon").innerHTML = ok ? "&#10003;" : (state === "busy" ? "&#8230;" : "&#10005;");
+    $("okIcon").style.color = $("okIcon").style.borderColor = ok || state === "busy" ? "#22e24a" : "#ff5a5a";
+    $("readyTitle").style.color = ok || state === "busy" ? "#22e24a" : "#ff5a5a";
+    $("launchBtn").disabled = state !== "ready";
+    $("launchLabel").textContent = state === "loaded" ? "GoldHEN Already Loaded ✓" : (state === "busy" ? "Checking..." : "Launch " + henFlavor);
+  }
+
+  function checkGoldHEN(done) {
+    var req = new XMLHttpRequest(), finished = false;
+    function finish(loaded) {
+      if (finished) return;
+      finished = true;
+      done(loaded);
+    }
+    req.open("GET", "/api/payload/status?check=" + new Date().getTime(), true);
+    req.timeout = 3000;
+    req.onreadystatechange = function () {
+      if (req.readyState !== 4) return;
+      var loaded = false;
+      try {
+        var status = req.status === 200 ? JSON.parse(req.responseText).status : "";
+        loaded = status === "ready" || status === "busy" || status === "loaded";
+      } catch (e) {}
+      finish(loaded);
+    };
+    req.onerror = function () { finish(false); };
+    req.ontimeout = function () { finish(false); };
+    try { req.send(); } catch (e) { finish(false); }
+  }
+
+  function showGoldHENLoaded() {
+    setState("loaded");
+    $("readyTitle").textContent = "GoldHEN is already loaded";
+    $("readyMsg").textContent = "GoldHEN is active. No need to launch it again.";
+    toast("GoldHEN is already loaded ✓");
+  }
+
+  var henRadios = document.querySelectorAll('input[name="henFlavor"]');
+  function syncHenFlavor(value, refresh) {
+    if (value !== "GoldHEN" && value !== "PS4HEN" && value !== "nexHEN") value = "GoldHEN";
+    henFlavor = value;
+    try { localStorage.setItem("jailbreakFlavor", henFlavor); } catch (e) {}
+    for (var i = 0; i < henRadios.length; i++) {
+      henRadios[i].checked = henRadios[i].value === henFlavor;
+      henRadios[i].parentNode.className = henRadios[i].checked ? "hen-option selected" : "hen-option";
+    }
+    if (!refresh || !supported) return;
+    if (henFlavor === "GoldHEN") {
+      setState("busy");
+      $("readyTitle").textContent = "Checking GoldHEN...";
+      $("readyMsg").textContent = "Checking whether GoldHEN is already active";
+      checkGoldHEN(function (loaded) { if (henFlavor !== "GoldHEN") return; if (loaded) showGoldHENLoaded(); else { setState("ready"); $("readyTitle").textContent = "GoldHEN Ready!"; $("readyMsg").textContent = "Press the button to launch GoldHEN"; } });
+    } else {
+      setState("ready");
+      $("readyTitle").textContent = henFlavor + " Ready!";
+      $("readyMsg").textContent = "Selected HEN flavor. Press the button to open WebKitty.";
+    }
+  }
+  for (var hi = 0; hi < henRadios.length; hi++) henRadios[hi].onchange = function () { if (this.checked) syncHenFlavor(this.value, true); };
+  syncHenFlavor(henFlavor, false);
+
+  if (supported && henFlavor === "GoldHEN") {
+    $("fw").textContent = fw;
+    setState("busy");
+    $("readyTitle").textContent = "Checking GoldHEN...";
+    $("readyMsg").textContent = "Checking whether GoldHEN is already active";
+    checkGoldHEN(function (loaded) {
+      if (henFlavor !== "GoldHEN") return;
+      if (loaded) showGoldHENLoaded();
+      else { setState("ready"); $("readyTitle").textContent = "GoldHEN Ready!"; $("readyMsg").textContent = "Press the button to launch GoldHEN"; }
+    });
+  } else if (supported) {
+    setState("ready");
+    $("readyTitle").textContent = henFlavor + " Ready!";
+    $("readyMsg").textContent = "Selected HEN flavor. Press the button to open WebKitty.";
+  } else {
+    setState("bad");
+    $("readyTitle").textContent = fw ? "Firmware not supported" : "Open on your PS4";
+    $("readyMsg").textContent = fw ? "This firmware has no configured exploit path" : "Open this page from the PS4 browser";
+  }
+
+  if (!supported) {
+    checkGoldHEN(function (loaded) { if (loaded) showGoldHENLoaded(); });
+  }
+
+  // ===== تحميل سكريبت الاستغلال وتشغيله =====
+  function loadScript(src, ok, fail) {
+    var s = document.createElement("script");
+    s.onload = ok; s.onerror = fail; s.src = src;
+    document.head.appendChild(s);
+  }
+
+  function openHenHost() {
+    try {
+      localStorage.setItem("jailbreakFlavor", henFlavor);
+      localStorage.setItem("dontHTTPS", "1");
+      sessionStorage.removeItem("theMZPendingPayload");
+      sessionStorage.removeItem("theMZPayloadInProgress");
+      sessionStorage.removeItem("jailbreakNow");
+      sessionStorage.removeItem("autoJbRetry");
+    } catch (e) {}
+    setState("busy");
+    $("readyTitle").textContent = "Opening WebKitty...";
+    $("readyMsg").textContent = "Starting " + henFlavor + " with the matching PS4 exploit";
+    location.href = "exploit/index.html#autostart=1";
+  }
+
+  $("launchBtn").onclick = function () {
+    if (!supported) { toast("Firmware is not supported or status is unavailable"); return; }
+    if (henFlavor === "GoldHEN") {
+      setState("busy");
+      $("readyTitle").textContent = "Checking GoldHEN...";
+      $("readyMsg").textContent = "Checking status before launch";
+      checkGoldHEN(function (loaded) { if (loaded) showGoldHENLoaded(); else openHenHost(); });
+      return;
+    }
+    openHenHost();
+  };
+
+  $("reload").onclick = function () { if (window.updateSiteCache) window.updateSiteCache(); else location.href = "cache.js?refresh=" + new Date().getTime(); };
+  $("apps").onclick = function () { location.href = "homebrew.html?v=18"; };
+  $("myps4").onclick = function () { location.href = "myps4.html?v=1"; };
+  $("tools").onclick = function () { location.href = "tools.html?v=12"; };
+
+  var aboutOverlay = $("aboutOverlay");
+  function closeAbout() { aboutOverlay.className = "about-overlay"; aboutOverlay.setAttribute("aria-hidden", "true"); $("aboutOpen").focus(); }
+  $("aboutOpen").onclick = function () { aboutOverlay.className = "about-overlay open"; aboutOverlay.setAttribute("aria-hidden", "false"); $("aboutClose").focus(); };
+  $("aboutClose").onclick = closeAbout;
+  aboutOverlay.onclick = function (event) { if (event.target === aboutOverlay) closeAbout(); };
+  document.addEventListener("keydown", function (event) { if (event.key === "Escape" && aboutOverlay.className.indexOf("open") !== -1) closeAbout(); });
+})();
+</script>
+</body>
+</html>
+

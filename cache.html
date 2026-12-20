@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" manifest="cache.manifest">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10071b">
+<title>Caching 2M ELSHAZLY Kit</title>
+<style>
+*{box-sizing:border-box}html,body{width:100%;min-height:100%;margin:0}body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background-color:#080510;background-image:linear-gradient(rgba(5,3,10,.24),rgba(5,3,10,.30)),url('images/2m-elshazly-allpages-bg-v69.jpg');background-position:center center;background-size:cover;background-repeat:no-repeat;background-attachment:fixed,fixed;color:#f7efff;font-family:Arial,Helvetica,sans-serif}.cache-card{width:100%;max-width:720px;min-height:390px;padding:36px 28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid #8f38d5;border-radius:22px;background:rgba(13,8,21,.92);box-shadow:0 0 34px rgba(147,54,226,.3),inset 0 0 28px rgba(82,28,127,.14)}.brand{font-size:15px;letter-spacing:5px;color:#d8b5ff;text-transform:uppercase}.brand b{color:#b45cff}.crown{margin:25px 0 10px;color:#c477ff;font-size:32px}.title{margin-top:72px;font-size:32px;font-weight:800;letter-spacing:.3px}.subtitle{margin:10px 0 28px;color:#b8a9c7;font-size:15px}.track{width:90%;max-width:400px;height:12px;overflow:hidden;border:1px solid #39264b;border-radius:99px;background:#20172c;box-shadow:0 0 15px rgba(166,79,255,.12)}.fill{width:0;height:100%;border-radius:inherit;background:linear-gradient(90deg,#7527c9,#c16aff);box-shadow:0 0 14px #a64cff;transition:width .25s ease}.percent{margin-top:12px;color:#cdb8e2;font-size:14px}.message{min-height:26px;margin-top:22px;color:#c989ff;font-size:16px;font-weight:700}.foot{margin-top:38px;color:#82768f;font-size:12px;letter-spacing:.4px}.error{color:#ff777f}.done{color:#c78aff}.retry{margin-top:15px;padding:10px 20px;border:1px solid #9246d0;border-radius:10px;background:#29113f;color:#fff;font-size:15px;cursor:pointer}.retry:focus{outline:2px solid #d5a2ff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main class="cache-card">
+  <div class="brand">PS4 <b>2M ELSHAZLY</b></div>
+
+  <div class="title">Caching 2M ELSHAZLY Kit</div>
+  <p class="subtitle">Preparing the WebKit pages for offline use</p>
+  <div class="track" role="progressbar" aria-label="Cache progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="fill" id="fill"></div></div>
+  <div class="percent" id="percent">0%</div>
+  <div class="message" id="message" aria-live="polite">Connecting to the cache…</div>
+  <button class="retry" id="retry" type="button" hidden>Try Again</button>
+  <div class="foot">2M ELSHAZLY · PS4 MODDING KIT</div>
+</main>
+<script>
+(function(){
+  var app=window.applicationCache, fill=document.getElementById('fill'), percent=document.getElementById('percent'), message=document.getElementById('message'), retry=document.getElementById('retry'), bar=document.querySelector('[role="progressbar"]'), finished=false, timer, forceUpdate=location.search.indexOf('update=')!==-1, alreadyReady=false;
+  try{alreadyReady=localStorage.getItem('theMZKitCacheReady')==='1'}catch(e){}
+  if(alreadyReady){location.replace('index.html');return;}
+  function progress(value){value=Math.max(0,Math.min(100,Math.round(value)));fill.style.width=value+'%';percent.textContent=value+'%';bar.setAttribute('aria-valuenow',String(value));}
+  function fail(text){if(finished)return;clearTimeout(timer);message.className='message error';message.textContent=text;retry.hidden=false;}
+  function complete(){if(finished)return;finished=true;clearTimeout(timer);progress(100);message.className='message done';message.textContent='Close Browser And Reopen To Open WebKitty';try{localStorage.setItem('theMZKitCacheReady','1')}catch(e){}}
+  retry.onclick=function(){location.reload(true)};
+  function modernCache(){
+    if(!window.fetch||!window.caches||!navigator.serviceWorker){fail('This browser does not support offline caching.');return;}
+    message.textContent='Preparing the offline cache…';
+    navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready;}).then(function(){return fetch('cache.manifest',{cache:'no-store'});}).then(function(response){if(!response.ok)throw new Error('manifest');return response.text();}).then(function(text){var inCache=false,files=[];text.split(/\r?\n/).forEach(function(line){line=line.trim();if(line==='CACHE:'){inCache=true;return}if(line==='NETWORK:'||line==='FALLBACK:'){inCache=false;return}if(inCache&&line&&line.charAt(0)!=='#'&&line.indexOf(':')<0)files.push(line)});if(!files.length)throw new Error('empty');return caches.open('the-mz-kit-v1').then(function(cache){var index=0;function next(){if(index>=files.length){complete();return Promise.resolve()}var file=files[index++];return fetch(file,{cache:'reload'}).then(function(response){if(!response.ok)throw new Error(file);return cache.put(file,response.clone())}).then(function(){progress(index/files.length*100);message.textContent='Caching 2M ELSHAZLY Kit…';return next()})}return next()})}).catch(function(){fail('Cache could not finish. Check the connection, then try again.');});
+  }
+  if(!app){modernCache();return;}
+  app.addEventListener('checking',function(){message.textContent='Checking 2M ELSHAZLY files…';});
+  app.addEventListener('downloading',function(){message.textContent='Caching 2M ELSHAZLY Kit…';progress(1);});
+  app.addEventListener('progress',function(event){if(event.lengthComputable&&event.total){progress(event.loaded/event.total*100)}else{var step=Math.min(94,parseInt(percent.textContent,10)+4);progress(step)}message.textContent='Caching 2M ELSHAZLY Kit…';});
+  app.addEventListener('cached',complete);
+  app.addEventListener('noupdate',complete);
+  app.addEventListener('updateready',function(){try{app.swapCache()}catch(e){}complete();setTimeout(function(){location.replace('index.html')},300);});
+  app.addEventListener('error',function(){fail('Cache could not finish. Check the connection, then try again.');});
+  app.addEventListener('obsolete',function(){fail('The cache manifest is unavailable. Refresh and try again.');});
+  timer=setTimeout(function(){if(!finished&&app.status===app.IDLE){fail('Cache did not start. Check the connection, then try again.')}},30000);
+  try{if(location.search.indexOf('update=')!==-1){app.update()}}catch(e){fail('Could not start the cache update.');}
+})();
+</script>
+</body>
+</html>
