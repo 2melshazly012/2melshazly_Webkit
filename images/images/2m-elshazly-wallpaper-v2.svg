@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08040f"/>
+      <stop offset=".48" stop-color="#10071c"/>
+      <stop offset="1" stop-color="#05030b"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="matrix(810 410 -380 750 760 515)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6821a3" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#180827" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amber" cx="0" cy="0" r="1" gradientTransform="matrix(470 330 -280 400 1750 680)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7a2b16" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#1a0817" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frame" x1="1435" y1="160" x2="1875" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffad36"/>
+      <stop offset=".48" stop-color="#f36c22"/>
+      <stop offset="1" stop-color="#8d37df"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="1480" y1="265" x2="1840" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#251038" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#080611" stop-opacity=".8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="gamePanelClip"><path d="m1469 244 54-71 252 4 52 74-14 558-56 69-252-6-40-68 4-560Z"/></clipPath>
+    <pattern id="stars" width="104" height="104" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="20" r="1.2" fill="#e6c3ff" fill-opacity=".36"/>
+      <circle cx="72" cy="67" r="1" fill="#c27aff" fill-opacity=".28"/>
+      <path d="M49 13v8m-4-4h8M91 89v6m-3-3h6" stroke="#ed8dff" stroke-opacity=".25" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#violet)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#amber)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#stars)" d="M0 0h1920v1080H0z"/>
+  <path d="M0 144 520 0h275L0 244v-100Zm0 790 755-350h270L0 1037v-103Zm1920-91-390 237h-255l645-386v149Z" fill="#a234e9" fill-opacity=".055"/>
+  <path d="M0 885 450 650m-250 430 475-250M115 0 0 59m1920 84-195 115" stroke="#bc55ff" stroke-opacity=".2" stroke-width="2"/>
+  <g filter="url(#glow)" opacity=".56">
+    <path d="m1431 201 83-111 297 5 78 112-17 633-92 111-300-7-65-107 16-636Z" stroke="url(#frame)" stroke-width="12"/>
+    <path d="m1462 230 63-83 263 4 61 86-16 593-67 82-263-6-48-80 7-596Z" stroke="#fa8c36" stroke-opacity=".42" stroke-width="3"/>
+  </g>
+  <image xlink:href="2m-elshazly-game-art.jpg" x="1445" y="160" width="410" height="730" preserveAspectRatio="xMidYMid slice" clip-path="url(#gamePanelClip)" opacity=".88"/>
+  <path d="m1469 244 54-71 252 4 52 74-14 558-56 69-252-6-40-68 4-560Z" fill="#090611" fill-opacity=".22"/>
+  <path d="m68 74 30 0 17 20-20 29-31-12-9-19 13-18Zm1756 829 27-21 23 8 2 24-26 18-21-13-5-16Z" fill="#ed6b2c" fill-opacity=".6"/>
+  <path d="m116 344 23-20 18 4-3 19-21 14-17-7v-10Zm1664-238 19-15 16 6-2 17-16 10-16-7-1-11Z" fill="#ab49f0" fill-opacity=".75"/>
+  <path d="M0 2h1920M0 1078h1920" stroke="#a447e4" stroke-opacity=".3" stroke-width="3"/>
+</svg>
